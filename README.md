@@ -19,7 +19,7 @@
 
 <br>
 
-| 🍎 **macOS 14+** · FolioSort 5.3.6 | 🪟 **Windows 10/11** · FolioSort 5.3 |
+| 🍎 **macOS 14+** · FolioSort 5.3.6 | 🪟 **Windows 10/11** · FolioSort 5.3.6 |
 |:---:|:---:|
 | [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.6/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
 | Apple Silicon & Intel · Signed & notarized by Apple | One-click install · Auto-updates · or the [direct .zip](https://github.com/tiagotrindade/FolioSort/releases/latest) |
@@ -465,7 +465,7 @@ Those manage a *library database*. FolioSort works on the **actual files and fol
 
 FolioSort 5 ships an update about every week, free for everyone who bought Pro or Elite. Since 5.0.0:
 
-**v5.3.6 — 30 Nov · macOS.** **Dates says which files it could not write, and why**: the finished screen lists each one under a plain cause, Show in Finder selects them and Copy list copies each path with its reason; the next scan starts those files unticked · the upgrade window says a Pro key is one key for 1 device, Mac or Windows. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.6)
+**v5.3.6 — 30 Nov · macOS & Windows.** **Dates says which files it could not write, and why**: the finished screen lists each one under a plain cause, with Show in Finder / Explorer and Copy list; the next scan starts those files unticked · on Windows, **thousands of files go to the Recycle Bin in a minute, not hours**, a drive whose bin is turned off is named before anything moves, iPhone HEIC photos show on PCs without the HEVC extension, and Organize asks first on a Google Takeout · the upgrade window says a Pro key is one key for 1 device, Mac or Windows. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.6)
 
 **v5.3.5 — 29 Nov · macOS.** **Google Takeout asks first**: a Takeout is always recognised in Organize and dated from Google's .json files, and before a run FolioSort offers the Google Photos screen · the Google Photos import files a photo that sits in several albums once, with what any of its copies knew · Merge Review gets Keep all / Use suggestions on each section · Organize's preview has a Folders | Files switch · long writes keep the Mac awake, and a metadata read that never answers gives up · the AI Search and Find by Photo undo arrow also takes back a Move. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.5)
 
