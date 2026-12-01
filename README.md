@@ -19,7 +19,7 @@
 
 <br>
 
-| 🍎 **macOS 14+** · FolioSort 5.3.7 | 🪟 **Windows 10/11** · FolioSort 5.3.6 |
+| 🍎 **macOS 14+** · FolioSort 5.3.7 | 🪟 **Windows 10/11** · FolioSort 5.3.7 |
 |:---:|:---:|
 | [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.7/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
 | Apple Silicon & Intel · Signed & notarized by Apple | One-click install · Auto-updates · or the [direct .zip](https://github.com/tiagotrindade/FolioSort/releases/latest) |
@@ -465,7 +465,7 @@ Those manage a *library database*. FolioSort works on the **actual files and fol
 
 FolioSort 5 ships an update about every week, free for everyone who bought Pro or Elite. Since 5.0.0:
 
-**v5.3.7 — 1 Dec · macOS.** **A scan whose folder is gone names it and keeps your work**: Duplicates, AI Cull, Best Shot, Blurry, Screenshots, Find a Person and Google Photos say "Source folder not found" with the full path (or that the folder cannot be read) instead of an empty result, and saved duplicates and unwritten stars, labels and marks stay · a refused Trash says why (an access rule on the files, or the disk's Trash) · a licence key pasted twice activates · Google Photos Auto-Sync with its drive unplugged fails once and picks up the waiting Takeout when the drive is back. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.7)
+**v5.3.7 — 1 Dec · macOS & Windows.** **A scan whose folder is gone names it and keeps your work**: Duplicates, AI Cull, Best Shot, Blurry, Screenshots, Find a Person and Google Photos say "Source folder not found" with the full path (or that the folder cannot be read) instead of an empty result, and saved duplicates and unwritten stars, labels and marks stay · a refused Trash says why (an access rule on the files, or the disk's Trash) · a licence key pasted twice activates · Google Photos Auto-Sync with its drive unplugged fails once and picks up the waiting Takeout when the drive is back · on Windows, FolioSort asks first when the Recycle Bin is too small for the files (Recycle What Fits or Cancel), and a disk quota counts as a full drive. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.7)
 
 **v5.3.6 — 30 Nov · macOS & Windows.** **Dates says which files it could not write, and why**: the finished screen lists each one under a plain cause, with Show in Finder / Explorer and Copy list; the next scan starts those files unticked · on Windows, **thousands of files go to the Recycle Bin in a minute, not hours**, a drive whose bin is turned off is named before anything moves, iPhone HEIC photos show on PCs without the HEVC extension, and Organize asks first on a Google Takeout · the upgrade window says a Pro key is one key for 1 device, Mac or Windows. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.6)
 
