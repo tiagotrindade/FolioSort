@@ -19,7 +19,7 @@
 
 <br>
 
-| 🍎 **macOS 14+** · FolioSort 5.3.7 | 🪟 **Windows 10/11** · FolioSort 5.3.7 |
+| 🍎 **macOS 14+** · FolioSort 5.3.7 | 🪟 **Windows 10/11** · FolioSort 5.3.6 |
 |:---:|:---:|
 | [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.7/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
 | Apple Silicon & Intel · Signed & notarized by Apple | One-click install · Auto-updates · or the [direct .zip](https://github.com/tiagotrindade/FolioSort/releases/latest) |
