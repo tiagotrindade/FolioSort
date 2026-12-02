@@ -19,7 +19,7 @@
 
 <br>
 
-| 🍎 **macOS 14+** · FolioSort 5.3.8 | 🪟 **Windows 10/11** · FolioSort 5.3.7 |
+| 🍎 **macOS 14+** · FolioSort 5.3.8 | 🪟 **Windows 10/11** · FolioSort 5.3.8 |
 |:---:|:---:|
 | [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.8/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
 | Apple Silicon & Intel · Signed & notarized by Apple | One-click install · Auto-updates · or the [direct .zip](https://github.com/tiagotrindade/FolioSort/releases/latest) |
@@ -465,7 +465,7 @@ Those manage a *library database*. FolioSort works on the **actual files and fol
 
 FolioSort 5 ships an update about every week, free for everyone who bought Pro or Elite. Since 5.0.0:
 
-**v5.3.8 — 2 Dec · macOS.** **Import from Card stops when the card comes out**: "Card disconnected — N imported, M not imported yet", no half-copied photo left behind, and putting the card back brings across only the rest · ejecting a card no longer freezes the window · a NAS that drops for a moment is no longer read as "already exists" or as a duplicate already there · Rename says why files failed · Find a Person goes back to the board without freezing and lands on the person you left · Edit metadata no longer pauses on a large AI Search index. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.8)
+**v5.3.8 — 2 Dec · macOS & Windows.** **Import from Card stops when the card comes out**: "Card disconnected — N imported, M not imported yet", no half-copied photo left behind, and putting the card back brings across only the rest · ejecting a card no longer freezes the window · a NAS that drops for a moment is no longer read as "already exists" or as a duplicate already there · Rename says why files failed · Find a Person goes back to the board without freezing and lands on the person you left · Edit metadata no longer pauses on a large AI Search index · on Windows, files recycled through a junction, a link or a mount point go to the Recycle Bin of the disk that really holds them, a cloud app (iCloud for Windows) that refuses a move or delete is named, and Empty Folders fills its list in one go. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.8)
 
 **v5.3.7 — 1 Dec · macOS & Windows.** **A scan whose folder is gone names it and keeps your work**: Duplicates, AI Cull, Best Shot, Blurry, Screenshots, Find a Person and Google Photos say "Source folder not found" with the full path (or that the folder cannot be read) instead of an empty result, and saved duplicates and unwritten stars, labels and marks stay · a refused Trash says why (an access rule on the files, or the disk's Trash) · a licence key pasted twice activates · Google Photos Auto-Sync with its drive unplugged fails once and picks up the waiting Takeout when the drive is back · on Windows, FolioSort asks first when the Recycle Bin is too small for the files (Recycle What Fits or Cancel), and a disk quota counts as a full drive. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.7)
 
