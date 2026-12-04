@@ -19,9 +19,9 @@
 
 <br>
 
-| 🍎 **macOS 14+** · FolioSort 5.3.8 | 🪟 **Windows 10/11** · FolioSort 5.3.8 |
+| 🍎 **macOS 14+** · FolioSort 5.3.9 | 🪟 **Windows 10/11** · FolioSort 5.3.8 |
 |:---:|:---:|
-| [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.8/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
+| [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.9/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
 | Apple Silicon & Intel · Signed & notarized by Apple | One-click install · Auto-updates · or the [direct .zip](https://github.com/tiagotrindade/FolioSort/releases/latest) |
 
 **No account · no card · no upload.** The Library is free with no limit, and Google Takeout import is free forever.
@@ -386,7 +386,7 @@ FolioSort keeps the library as **plain folders** and does everything around them
 ## How to install
 
 ### macOS
-1. Download [**`FolioSort.dmg`**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.8/FolioSort.dmg) (5.3.8 — the app offers each update by itself).
+1. Download [**`FolioSort.dmg`**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.9/FolioSort.dmg) (5.3.9 — the app offers each update by itself).
 2. Open the DMG and drag **FolioSort** to **Applications**.
 3. Launch it — **signed and notarized by Apple**, so it opens with no Gatekeeper warning.
 
@@ -464,6 +464,8 @@ Those manage a *library database*. FolioSort works on the **actual files and fol
 ## Changelog
 
 FolioSort 5 ships an update about every week, free for everyone who bought Pro or Elite. Since 5.0.0:
+
+**v5.3.9 — 4 Dec · macOS.** **Updates install themselves when you quit** — no update window over your work, the status bar says when one is ready · Find a Person: ⌘-click several people and Hide, split or send them in one step · AI Search: Do something… on the photos you found · the **Library keeps its photos on a NAS** that answers slowly or drops part-way, never reads Synology/QNAP @eaDir or #recycle, and stops reading a NAS that stops answering within a minute while the rest of the app keeps working · Find a Person keeps the people found when you quit mid-scan or the NAS mounts late · Places no longer freezes on a lookup that never answers · no more freezes on a big Library selection, Tidy Up's Show all folders or a huge Workflow review. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.9)
 
 **v5.3.8 — 2 Dec · macOS & Windows.** **Import from Card stops when the card comes out**: "Card disconnected — N imported, M not imported yet", no half-copied photo left behind, and putting the card back brings across only the rest · ejecting a card no longer freezes the window · a NAS that drops for a moment is no longer read as "already exists" or as a duplicate already there · Rename says why files failed · Find a Person goes back to the board without freezing and lands on the person you left · Edit metadata no longer pauses on a large AI Search index · on Windows, files recycled through a junction, a link or a mount point go to the Recycle Bin of the disk that really holds them, a cloud app (iCloud for Windows) that refuses a move or delete is named, and Empty Folders fills its list in one go. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.8)
 
@@ -553,7 +555,7 @@ or write to **feedback@foliosort.app** — we usually ship a fix within hours.
 
 Know someone with 30,000 photos in one folder? **[Send them the link](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=share)** — the free tier is enough to fix their Takeout export tonight.
 
-⬇️ **[Download for macOS](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.8/FolioSort.dmg)** · 🪟 **[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github)** · 🌐 **[foliosort.app](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=footer)**
+⬇️ **[Download for macOS](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.9/FolioSort.dmg)** · 🪟 **[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github)** · 🌐 **[foliosort.app](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=footer)**
 
 ![Page visits](https://hits.sh/github.com/tiagotrindade/FolioSort.svg?style=flat-square&label=Page%20visits&color=8b5cf6)
 
