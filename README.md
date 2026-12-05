@@ -8,7 +8,7 @@
 
 **Nothing imported. Nothing uploaded. Pay once, own it forever.**
 
-### 🎉 [New in 5.2: Tidy Up — a folder of photos in order, and you see it first](#-new-in-52--tidy-up)
+### 🎉 [New in 5.3.10: the Library shows your photos while it reads them, and keeps them when a NAS drops](#-library--every-photo-on-every-drive-in-one-timeline)
 
 [![Latest release](https://img.shields.io/github/v/release/tiagotrindade/FolioSort?label=latest&color=8b5cf6)](https://github.com/tiagotrindade/FolioSort/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/tiagotrindade/FolioSort/total?color=8b5cf6)](https://github.com/tiagotrindade/FolioSort/releases)
