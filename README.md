@@ -19,9 +19,9 @@
 
 <br>
 
-| 🍎 **macOS 14+** · FolioSort 5.3.9 | 🪟 **Windows 10/11** · FolioSort 5.3.8 |
+| 🍎 **macOS 14+** · FolioSort 5.3.10 | 🪟 **Windows 10/11** · FolioSort 5.3.10 |
 |:---:|:---:|
-| [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.9/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
+| [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.10/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
 | Apple Silicon & Intel · Signed & notarized by Apple | One-click install · Auto-updates · or the [direct .zip](https://github.com/tiagotrindade/FolioSort/releases/latest) |
 
 **No account · no card · no upload.** The Library is free with no limit, and Google Takeout import is free forever.
@@ -133,6 +133,7 @@ FolioSort reads the folders and drives your photos are already on and shows them
 
 - **Six views** — Home, Timeline, Map, People, Events and Places. Zoom from decades down to a single day.
 - **Ghost tiles** — unplug a drive and its photos *stay*, greyed, with the name of the drive to go and get. Plug it back in and they fill in, in place, with no rebuild.
+- **At home on a NAS** — if a share stops answering, the rest of FolioSort keeps working and the share's photos wait, greyed, until it is back. On a first read you watch the photos come in instead of a blank page.
 - **RAW + JPEG as one photo**, and a Live Photo's video behind its still.
 - **A Home for your photos** — *On this day*, recent events named by where and when, and a short list of what needs fixing.
 - **A proper viewer** — zoom, full screen, details, video, rotate with Undo.
@@ -386,7 +387,7 @@ FolioSort keeps the library as **plain folders** and does everything around them
 ## How to install
 
 ### macOS
-1. Download [**`FolioSort.dmg`**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.9/FolioSort.dmg) (5.3.9 — the app offers each update by itself).
+1. Download [**`FolioSort.dmg`**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.10/FolioSort.dmg) (5.3.10 — the app offers each update by itself).
 2. Open the DMG and drag **FolioSort** to **Applications**.
 3. Launch it — **signed and notarized by Apple**, so it opens with no Gatekeeper warning.
 
@@ -464,6 +465,8 @@ Those manage a *library database*. FolioSort works on the **actual files and fol
 ## Changelog
 
 FolioSort 5 ships an update about every week, free for everyone who bought Pro or Elite. Since 5.0.0:
+
+**v5.3.10 — 5 Dec · macOS & Windows.** **The Library's first read shows the photos it is going through**, and the sidebar says "N ready" when it ends while you are elsewhere · Find a Person: Fix person › New person… moves photos to a person you type by name · a NAS or share that stops answering keeps its photos, greyed, and on the Mac the "can't be read right now" note goes by itself when the share is back · a folder reached through a symlink or junction is treated as the share it points to · Google Takeout photos with their own date still get the place from the .json · Duplicates, Blurry and AI Cull stop after the first 20 failed moves · Combine Photos fills its Grid rows · on Windows, updates download on their own, the People board hides several people at once and AI Search's Do something… works on your results. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.10)
 
 **v5.3.9 — 4 Dec · macOS.** **Updates install themselves when you quit** — no update window over your work, the status bar says when one is ready · Find a Person: ⌘-click several people and Hide, split or send them in one step · AI Search: Do something… on the photos you found · the **Library keeps its photos on a NAS** that answers slowly or drops part-way, never reads Synology/QNAP @eaDir or #recycle, and stops reading a NAS that stops answering within a minute while the rest of the app keeps working · Find a Person keeps the people found when you quit mid-scan or the NAS mounts late · Places no longer freezes on a lookup that never answers · no more freezes on a big Library selection, Tidy Up's Show all folders or a huge Workflow review. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.9)
 
@@ -555,7 +558,7 @@ or write to **feedback@foliosort.app** — we usually ship a fix within hours.
 
 Know someone with 30,000 photos in one folder? **[Send them the link](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=share)** — the free tier is enough to fix their Takeout export tonight.
 
-⬇️ **[Download for macOS](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.9/FolioSort.dmg)** · 🪟 **[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github)** · 🌐 **[foliosort.app](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=footer)**
+⬇️ **[Download for macOS](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.10/FolioSort.dmg)** · 🪟 **[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github)** · 🌐 **[foliosort.app](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=footer)**
 
 ![Page visits](https://hits.sh/github.com/tiagotrindade/FolioSort.svg?style=flat-square&label=Page%20visits&color=8b5cf6)
 
