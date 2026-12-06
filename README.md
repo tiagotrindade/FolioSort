@@ -19,9 +19,9 @@
 
 <br>
 
-| 🍎 **macOS 14+** · FolioSort 5.3.11 | 🪟 **Windows 10/11** · FolioSort 5.3.10 |
+| 🍎 **macOS 14+** · FolioSort 5.3.12 | 🪟 **Windows 10/11** · FolioSort 5.3.12 |
 |:---:|:---:|
-| [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.11/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
+| [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.12/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
 | Apple Silicon & Intel · Signed & notarized by Apple | One-click install · Auto-updates · or the [direct .zip](https://github.com/tiagotrindade/FolioSort/releases/latest) |
 
 **No account · no card · no upload.** The Library is free with no limit, and Google Takeout import is free forever.
@@ -387,7 +387,7 @@ FolioSort keeps the library as **plain folders** and does everything around them
 ## How to install
 
 ### macOS
-1. Download [**`FolioSort.dmg`**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.11/FolioSort.dmg) (5.3.11 — the app offers each update by itself).
+1. Download [**`FolioSort.dmg`**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.12/FolioSort.dmg) (5.3.12 — the app offers each update by itself).
 2. Open the DMG and drag **FolioSort** to **Applications**.
 3. Launch it — **signed and notarized by Apple**, so it opens with no Gatekeeper warning.
 
@@ -466,7 +466,9 @@ Those manage a *library database*. FolioSort works on the **actual files and fol
 
 FolioSort 5 ships an update about every week, free for everyone who bought Pro or Elite. Since 5.0.0:
 
-**v5.3.11 — 5 Dec · macOS.** **Workflows get a Pick by Hand step**: the run pauses on AI Cull so you choose what goes · the Library deletes into a NAS share's own Recycle Bin (`#recycle`), with Undo · a Live Photo's video goes with its photo in AI Cull, Duplicates, Blurry, Screenshots and Workflows, and the pair keeps one name · Duplicates no longer calls a camera's RAW and its own JPEG a possible match. Windows stays on 5.3.10.
+**v5.3.12 — 6 Dec · macOS & Windows.** **On the Mac, FolioSort checks that a drive's Trash will take files before it promises the Trash**: an external drive whose Trash folder your account can't write to is named when you pick the folder, before the scan · AI Cull's Move and Copy to a folder take a Live Photo's video too · a Google Takeout run's output is never imported again into itself · Find a Person regroups less often on a big scan, and on Windows uses far less memory · Reminder Photos and the Library's mini map keep the window responsive.
+
+**v5.3.11 — 5 Dec · macOS & Windows.** **Workflows get a Pick by Hand step**: the run pauses on AI Cull so you choose what goes · the Library deletes into a NAS share's own Recycle Bin (`#recycle`), with Undo · a Live Photo's video goes with its photo in AI Cull, Duplicates, Blurry, Screenshots and Workflows, and the pair keeps one name · Duplicates no longer calls a camera's RAW and its own JPEG a possible match.
 
 **v5.3.10 — 5 Dec · macOS & Windows.** **The Library's first read shows the photos it is going through**, and the sidebar says "N ready" when it ends while you are elsewhere · Find a Person: Fix person › New person… moves photos to a person you type by name · a NAS or share that stops answering keeps its photos, greyed, and on the Mac the "can't be read right now" note goes by itself when the share is back · a folder reached through a symlink or junction is treated as the share it points to · Google Takeout photos with their own date still get the place from the .json · Duplicates, Blurry and AI Cull stop after the first 20 failed moves · Combine Photos fills its Grid rows · on Windows, updates download on their own, the People board hides several people at once and AI Search's Do something… works on your results. → [Notes](https://github.com/tiagotrindade/FolioSort/releases/tag/v5.3.10)
 
@@ -560,7 +562,7 @@ or write to **feedback@foliosort.app** — we usually ship a fix within hours.
 
 Know someone with 30,000 photos in one folder? **[Send them the link](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=share)** — the free tier is enough to fix their Takeout export tonight.
 
-⬇️ **[Download for macOS](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.11/FolioSort.dmg)** · 🪟 **[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github)** · 🌐 **[foliosort.app](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=footer)**
+⬇️ **[Download for macOS](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.12/FolioSort.dmg)** · 🪟 **[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github)** · 🌐 **[foliosort.app](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=footer)**
 
 ![Page visits](https://hits.sh/github.com/tiagotrindade/FolioSort.svg?style=flat-square&label=Page%20visits&color=8b5cf6)
 
