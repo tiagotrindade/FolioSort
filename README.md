@@ -19,9 +19,9 @@
 
 <br>
 
-| 🍎 **macOS 14+** · FolioSort 5.3.12 | 🪟 **Windows 10/11** · FolioSort 5.3.12 |
+| 🍎 **macOS 14+** · FolioSort 5.3.13 | 🪟 **Windows 10/11** · FolioSort 5.3.13 |
 |:---:|:---:|
-| [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.12/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
+| [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.13/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
 | Apple Silicon & Intel · Signed & notarized by Apple | One-click install · Auto-updates · or the [direct .zip](https://github.com/tiagotrindade/FolioSort/releases/latest) |
 
 **No account · no card · no upload.** The Library is free with no limit, and Google Takeout import is free forever.
@@ -387,7 +387,7 @@ FolioSort keeps the library as **plain folders** and does everything around them
 ## How to install
 
 ### macOS
-1. Download [**`FolioSort.dmg`**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.12/FolioSort.dmg) (5.3.12 — the app offers each update by itself).
+1. Download [**`FolioSort.dmg`**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.13/FolioSort.dmg) (5.3.13 — the app offers each update by itself).
 2. Open the DMG and drag **FolioSort** to **Applications**.
 3. Launch it — **signed and notarized by Apple**, so it opens with no Gatekeeper warning.
 
@@ -465,6 +465,8 @@ Those manage a *library database*. FolioSort works on the **actual files and fol
 ## Changelog
 
 FolioSort 5 ships an update about every week, free for everyone who bought Pro or Elite. Since 5.0.0:
+
+**v5.3.13 — 7 Dec · macOS & Windows.** **Type `#` before a word to search keywords only**, and the Library says when a word is not one of your keywords · keywords you write with FolioSort are found by the search right away · Organize's classic screen shows its check for photos the destination already has · on the Mac, Find a Person stays responsive with thousands of matches · on Windows, the Recycle Bin works on exFAT and FAT32 fixed disks, a drive with no Recycle Bin is named before anything moves, and "Recycle what fits" stops at the Recycle Bin's size.
 
 **v5.3.12 — 6 Dec · macOS & Windows.** **On the Mac, FolioSort checks that a drive's Trash will take files before it promises the Trash**: an external drive whose Trash folder your account can't write to is named when you pick the folder, before the scan · AI Cull's Move and Copy to a folder take a Live Photo's video too · a Google Takeout run's output is never imported again into itself · Find a Person regroups less often on a big scan, and on Windows uses far less memory · Reminder Photos and the Library's mini map keep the window responsive.
 
@@ -562,7 +564,7 @@ or write to **feedback@foliosort.app** — we usually ship a fix within hours.
 
 Know someone with 30,000 photos in one folder? **[Send them the link](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=share)** — the free tier is enough to fix their Takeout export tonight.
 
-⬇️ **[Download for macOS](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.12/FolioSort.dmg)** · 🪟 **[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github)** · 🌐 **[foliosort.app](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=footer)**
+⬇️ **[Download for macOS](https://github.com/tiagotrindade/FolioSort/releases/download/v5.3.13/FolioSort.dmg)** · 🪟 **[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github)** · 🌐 **[foliosort.app](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=footer)**
 
 ![Page visits](https://hits.sh/github.com/tiagotrindade/FolioSort.svg?style=flat-square&label=Page%20visits&color=8b5cf6)
 
