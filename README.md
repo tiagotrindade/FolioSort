@@ -19,9 +19,9 @@
 
 <br>
 
-| 🍎 **macOS 14+** · FolioSort 5.4.0 | 🪟 **Windows 10/11** · FolioSort 5.4.0 |
+| 🍎 **macOS 14+** · FolioSort 5.5.0 | 🪟 **Windows 10/11** · FolioSort 5.4.0 |
 |:---:|:---:|
-| [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.4.0/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
+| [**⬇️ Download FolioSort.dmg — free**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.5.0/FolioSort.dmg) | [**Get it from the Microsoft Store — free**](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github) |
 | Apple Silicon & Intel · Signed & notarized by Apple | One-click install · Auto-updates · or the [direct .zip](https://github.com/tiagotrindade/FolioSort/releases/latest) |
 
 **No account · no card · no upload.** The Library is free with no limit, and Google Takeout import is free forever.
@@ -387,7 +387,7 @@ FolioSort keeps the library as **plain folders** and does everything around them
 ## How to install
 
 ### macOS
-1. Download [**`FolioSort.dmg`**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.4.0/FolioSort.dmg) (5.4.0 — the app offers each update by itself).
+1. Download [**`FolioSort.dmg`**](https://github.com/tiagotrindade/FolioSort/releases/download/v5.5.0/FolioSort.dmg) (5.5.0 — the app offers each update by itself).
 2. Open the DMG and drag **FolioSort** to **Applications**.
 3. Launch it — **signed and notarized by Apple**, so it opens with no Gatekeeper warning.
 
@@ -397,7 +397,7 @@ macOS 14 (Sonoma) or later · Apple Silicon or Intel.
 **Microsoft Store (recommended):** open the **[FolioSort listing](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github)** and click **Get** — the Store installs it and keeps it up to date. Certified by Microsoft, no SmartScreen warning.
 
 **Direct download** (no Microsoft account, or a work PC that blocks the Store):
-1. Download **`FolioSort-<version>-windows.zip`** from the [latest release](https://github.com/tiagotrindade/FolioSort/releases/latest).
+1. Download **`FolioSort-<version>-windows.zip`** from the [download page](https://www.foliosort.app/download). Some releases are macOS only, so the latest release on GitHub may not have one.
 2. Right-click it → **Properties** → tick **Unblock** → OK.
 3. Extract it anywhere and open **Install First.html**.
 
@@ -465,6 +465,8 @@ Those manage a *library database*. FolioSort works on the **actual files and fol
 ## Changelog
 
 FolioSort 5 ships an update about every week, free for everyone who bought Pro or Elite. Since 5.0.0:
+
+**v5.5.0 — 22 Dec · macOS.** **Copy from Apple Photos… in the Library copies all photos, your Favorites or one album into a folder**, with Stop, Copy the rest and Undo, and stops when the destination or the Mac's own disk is almost full · **AI Search understands Japanese, Chinese and Korean searches** · the Text mode is now Written words and says why a search found nothing · **Merge leaves out photos the destination already has**, under any name or folder, with a report that adds up · Events › Use all · Organize makes no "UnknownUnknown" folders and says how many screenshots it filed · Workflows show a warning on a step with errors · right-click › Move to Trash in the Library no longer moves the photo next to the one you clicked · Takeout keeps Google dates before 1995.
 
 **v5.4.0 — 11 Dec · macOS & Windows.** **On the Mac, compare Apple Photos with your folders and keep one copy of each photo**, and copy out the photos only Photos has, as originals with their capture dates · **a Settings switch for usage statistics and crash reports** · Library › People shows how many photos were read for faces, with Read the rest (Elite) · sharper faces on the "Is this the same person?" card, and a click opens the photo · a deep-blue sidebar · Merge names another app's photo library and never reads it, and its clean-up works on a NAS or a drive with no Trash · Dates and Places check a read-only drive before writing · Undo of a Copy removes copies of photos dated in the future · big Google Photos Takeouts scan much faster · on Windows, a folder that fails mid-scan is skipped and Find a Person uses much less memory.
 
@@ -570,7 +572,7 @@ or write to **feedback@foliosort.app** — we usually ship a fix within hours.
 
 Know someone with 30,000 photos in one folder? **[Send them the link](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=share)** — the free tier is enough to fix their Takeout export tonight.
 
-⬇️ **[Download for macOS](https://github.com/tiagotrindade/FolioSort/releases/download/v5.4.0/FolioSort.dmg)** · 🪟 **[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github)** · 🌐 **[foliosort.app](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=footer)**
+⬇️ **[Download for macOS](https://github.com/tiagotrindade/FolioSort/releases/download/v5.5.0/FolioSort.dmg)** · 🪟 **[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nlw1xwgk181?cid=github)** · 🌐 **[foliosort.app](https://foliosort.app?utm_source=github&utm_medium=readme&utm_campaign=footer)**
 
 ![Page visits](https://hits.sh/github.com/tiagotrindade/FolioSort.svg?style=flat-square&label=Page%20visits&color=8b5cf6)
 
