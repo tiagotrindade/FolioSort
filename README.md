@@ -93,7 +93,7 @@ Four of them, not four thousand — these people wrote in after buying, and the 
 
 | | |
 |---|---|
-| 🌍 **Six languages** | English, Deutsch, Español, Français, **日本語** and **简体中文** — following your system, or chosen in Settings › Language. Folder names stay the same in every language. |
+| 🌍 **19 languages** | English, German, Spanish, French, Italian, Brazilian Portuguese, Dutch, Polish, Czech, Danish, Norwegian, Swedish, Finnish, Russian, Turkish, **日本語**, **한국어**, **简体中文** and **繁體中文**, following your system or chosen in Settings › Language. Folder names stay the same in every language. |
 | 🗜️ **Takeout as .zip** | Exit Cloud Kit and Google Photos take a folder of `.zip` files (or the files themselves) and offer *Unzip and continue*. |
 | 🙋 **"Is this Ana?"** | People compares new faces with everyone you have named — on any folder or drive, connected or not — and asks before joining them. |
 | 🛑 **Asks before it hurts** | Organize asks before a Move files photos by a date that is not their own; Merge asks before it fills your disk; a NAS without a Trash gets *Skip / Keep both / Replace*. |
